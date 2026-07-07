@@ -1,0 +1,8 @@
+{
+  "name": "CreatorFlow AI",
+  "description": "An interactive 6-in-1 AI Content Strategist and Co-Writer that transforms raw video ideas into scroll-stopping 0-35s Reels scripts, SEO captions, hashtags, and engagement drivers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
